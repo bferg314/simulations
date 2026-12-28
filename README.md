@@ -91,7 +91,8 @@ A high-fidelity hemodynamic simulation inside a blood vessel.
 - **Core**: HTML5, Vanilla JavaScript (ES6+)
 - **Styling**: CSS3 (Variables, Grid, Flexbox, Animations)
 - **3D Graphics**: [Three.js](https://threejs.org/)
-- **UI Controls**: [Tweakpane](https://tweakpane.github.io/plugin-essential/)
+- **2D Graphics**: [PixiJS](https://pixijs.com/) and [p5.js](https://p5js.org/), in some simulations
+- **UI Controls**: [Tweakpane](https://tweakpane.github.io/docs/)
 
 ## 💻 Local Development
 
